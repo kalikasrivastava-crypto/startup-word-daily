@@ -380,7 +380,7 @@ def make(topic):
     # post copy, ready to paste into YouTube Shorts / Reels
     hook = script["segments"][0]["say"]
     (OUT / f"{slug}.txt").write_text(
-        f"TITLE: {script['word']}: explained in 25 seconds #shorts\n\n"
+        f"TITLE: {script['word']}: explained in 30 seconds #shorts\n\n"
         f"DESCRIPTION:\n{hook} {script['segments'][1]['say']}\n\n"
         f"A new startup word every day. Follow {HANDLE}.\n\n"
         f"#startups #entrepreneurship #founders #startupindia #business #shorts\n")

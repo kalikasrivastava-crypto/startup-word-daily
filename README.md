@@ -3,6 +3,8 @@
 **One startup word a day, explained in 30 seconds.** A vertical short for Indian students and
 first-time founders who keep hearing "runway", "moat" and "burn rate" and want them in plain words.
 
+**Live page:** [youtube.com/@StartupWordDaily](https://www.youtube.com/@StartupWordDaily) · **Posted video:** [youtube.com/shorts/wb0y-MW2_2s](https://youtube.com/shorts/wb0y-MW2_2s)
+
 One command in, one finished 1080×1920 video out:
 
 ```bash
