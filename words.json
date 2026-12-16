@@ -1,0 +1,47 @@
+{
+  "runway": {
+    "word": "Runway",
+    "segments": [
+      {"label": "TODAY'S WORD", "card": "Runway", "say": "Your startup has a secret countdown clock. Here's how to read it."},
+      {"label": "WHAT IT MEANS", "card": "Months until the cash hits zero", "say": "Runway is how many months you can survive before the money runs out. Cash in the bank, divided by what you burn each month."},
+      {"label": "IN REAL LIFE", "card": "60 lakh ÷ 5 lakh a month = 12 months", "say": "Sixty lakh in the bank, burning five lakh a month? That's twelve months of runway. Start raising with at least six months left."},
+      {"label": "REMEMBER", "card": "Know your runway, or it decides for you", "say": "Know your runway, or it decides for you. Follow Startup Word Daily for a new word every day."}
+    ]
+  },
+  "pivot": {
+    "word": "Pivot",
+    "segments": [
+      {"label": "TODAY'S WORD", "card": "Pivot", "say": "Slack started as a video game. Then it pivoted."},
+      {"label": "WHAT IT MEANS", "card": "New direction, same lessons", "say": "A pivot is when a startup changes its strategy but keeps what it learned. Same team, new bet."},
+      {"label": "IN REAL LIFE", "card": "From a failed game to Slack", "say": "Their game, Glitch, flopped. But the chat tool the team built for themselves became Slack, a company worth billions."},
+      {"label": "REMEMBER", "card": "Pivoting isn't failing. It's listening.", "say": "Pivoting isn't failing. It's listening. Follow Startup Word Daily for a new word every day."}
+    ]
+  },
+  "moat": {
+    "word": "Moat",
+    "segments": [
+      {"label": "TODAY'S WORD", "card": "Moat", "say": "Why can't someone just copy WhatsApp tomorrow? One word. Moat."},
+      {"label": "WHAT IT MEANS", "card": "What stops rivals from copying you", "say": "A moat is whatever makes your business hard to copy. Network effects, a brand, patents, or costs nobody can match."},
+      {"label": "IN REAL LIFE", "card": "Everyone you know is already there", "say": "Anyone can build a chat app. But your family group is on WhatsApp, so you stay. That's a network effect moat."},
+      {"label": "REMEMBER", "card": "No moat? You're an idea waiting to be copied.", "say": "No moat? You're just a good idea waiting to be copied. Follow Startup Word Daily for a new word every day."}
+    ]
+  },
+  "burn rate": {
+    "word": "Burn Rate",
+    "segments": [
+      {"label": "TODAY'S WORD", "card": "Burn Rate", "say": "Every startup is on fire. The question is how fast."},
+      {"label": "WHAT IT MEANS", "card": "Money out minus money in, every month", "say": "Burn rate is how much cash you lose each month. Salaries, rent, servers, minus whatever revenue comes in."},
+      {"label": "IN REAL LIFE", "card": "Spend 8 lakh, earn 3 lakh = burn 5 lakh", "say": "Spend eight lakh a month, earn three? Your burn rate is five lakh. Investors check this number first."},
+      {"label": "REMEMBER", "card": "Burn slow enough to find what works", "say": "Burn slow enough to find what works. Follow Startup Word Daily for a new word every day."}
+    ]
+  },
+  "bootstrapping": {
+    "word": "Bootstrapping",
+    "segments": [
+      {"label": "TODAY'S WORD", "card": "Bootstrapping", "say": "Zoho never raised venture capital. It still became a giant."},
+      {"label": "WHAT IT MEANS", "card": "Growing on your own revenue, no VC", "say": "Bootstrapping means building your company with your own savings and customer revenue, instead of investor money."},
+      {"label": "IN REAL LIFE", "card": "Zoho: profitable, founder-owned", "say": "Zoho grew from Chennai to millions of users worldwide, paid for by customers, and its founders kept control."},
+      {"label": "REMEMBER", "card": "Customers are the best investors", "say": "Your customers can be your best investors. Follow Startup Word Daily for a new word every day."}
+    ]
+  }
+}
